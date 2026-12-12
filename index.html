@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="description" content="แปะแพตช์ภาษาไทย Matsukata Hiroki no World Fishing รุ่น BPS The Choice SLPS-02041 พร้อมซับไทยและสูตรเสริมสำหรับ DuckStation"><meta name="theme-color" content="#215b46">
+<title>ตกปลารอบโลก ของฮิโรกิ มัตสึคาตะ | แพตช์ภาษาไทย PS1</title>
+
+<link rel="stylesheet" href="./assets/site-v1.1.css">
+
+
+
+<script defer src="./assets/app.js"></script><link rel="stylesheet" href="./assets/rom-source-v1.6.css">
+<link rel="stylesheet" href="./assets/rom-sha1-checker-v1.7.css">
+<script defer src="./assets/rom-sha1-checker-v1.8.js"></script>
+</head><body>
+<a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
+<header class="topbar"><a class="back-link" href="/">← กลับหน้ารวมแพตช์</a><span class="top-note">PLAYSTATION 1 · SLPS-02041</span></header>
+<figure class="landscape-banner"><img src="./assets/fishing-journey-header-v1.1.png" width="2172" height="724" alt="ภาพวาดเส้นทางนักตกปลา จากน้ำตก แม่น้ำ และบึงน้ำไปสู่ทะเล มีปลาในแม่น้ำและปลามาร์ลินในทะเล"></figure><main id="main-content" class="page-shell">  <section class="game-intro" aria-labelledby="game-title">
+<div><span class="release-badge">แพตช์ภาษาไทย v1.0 · PlayStation 1</span>
+<h1 id="game-title">ตกปลารอบโลก<br>ของฮิโรกิ มัตสึคาตะ</h1>
+<p>Matsukata Hiroki no World Fishing</p>
+<p><strong>BPS The Choice · SLPS-02041</strong> เท่านั้น</p></div>
+<figure class="hero-cover"><img src="./assets/cover-matsukata-th.png" width="1333" height="1180" alt="ปกภาษาไทย ตกปลารอบโลก ของฮิโรกิ มัตสึคาตะ รุ่น BPS The Choice รหัส SLPS-02041"></figure></section>
+<section class="patch-card" aria-labelledby="patch-title">
+   <div class="card-heading"><div><p class="section-tag">เริ่มต้นที่นี่</p><h2 id="patch-title">แปะแพตช์ภาษาไทย</h2></div><span class="badge">BIN → BIN + CUE</span></div>
+   <ol class="steps" aria-label="ขั้นตอน"><li id="step-source" class="current"><span>1</span>เลือกต้นฉบับ</li><li id="step-check"><span>2</span>ตรวจและแปะแพตช์</li><li id="step-save"><span>3</span>บันทึกฉบับไทย</li></ol>
+   <label class="file-zone" for="rom-file"><svg viewbox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 5h17l8 8v28H12zM29 5v9h8"></path><circle cx="24" cy="28" r="8"></circle><circle cx="24" cy="28" r="2"></circle></svg><span class="file-label">เลือกไฟล์ .BIN ต้นฉบับภาษาญี่ปุ่น</span><span class="file-help">BPS The Choice · SLPS-02041 · 694,397,424 ไบต์</span><input id="rom-file" type="file" accept=".bin" aria-describedby="file-hint"></label>
+   <p id="selected-file" class="selected-file">ยังไม่ได้เลือกไฟล์</p>
+   <p id="file-hint" class="hint">ตรวจไฟล์ในเครื่องก่อนดาวน์โหลดแพตช์ประมาณ 437 MiB รอมของคุณจะอยู่ในเครื่องตลอดขั้นตอน แนะนำให้ใช้คอมพิวเตอร์และเน็ตที่เสถียร</p>
+   <div class="actions"><button id="patch-button" class="button primary" disabled>ตรวจสอบและแปะแพตช์ <span aria-hidden="true">→</span></button><button id="cancel-button" class="button subtle" hidden>ยกเลิก</button></div>
+   <div id="progress-wrap" class="progress-wrap" hidden><div class="progress-heading"><span id="progress-label">กำลังเตรียมแพตช์</span><span id="progress-value">0%</span></div><progress id="progress" max="100" value="0" aria-label="ความคืบหน้าการแปะแพตช์"></progress></div>
+   <p id="status" class="status" role="status" aria-live="polite">เลือก BIN เพื่อเริ่มต้น ไฟล์ต้นฉบับจะไม่ถูกเขียนทับ</p>
+   <div id="result" class="result" hidden><div class="success-mark" aria-hidden="true">✓</div><div><h3>ฉบับภาษาไทยพร้อมแล้ว</h3><p>ตรวจ SHA-256 ทั้งแผ่นแล้ว ข้อมูลตรงกับรุ่นที่ทดสอบใน DuckStation</p><div class="downloads"><a id="download-bin" class="button primary" download>ดาวน์โหลด BIN ภาษาไทย ↓</a><a id="download-cue" class="button secondary" download>ดาวน์โหลด CUE ↓</a></div><p class="hint">บันทึกทั้งสองไฟล์ไว้ในโฟลเดอร์เดียวกัน แล้วเปิด CUE ใน DuckStation<br>ชื่อ BIN ต้องเป็น <code>Matsukata_TheChoice_Thai_v1.0.bin</code> ตามที่ CUE อ้างอิง</p></div></div>
+   <noscript><p class="status error">กรุณาเปิด JavaScript เพื่อใช้เครื่องมือแปะแพตช์ในเบราว์เซอร์</p></noscript>
+  </section><div class="support-grid">
+<section class="support-card"><span class="section-tag">ฉบับภาษาไทย</span><h2>สิ่งที่อยู่ในแพตช์</h2>
+<p>เล่นได้ทั้ง BILLFISH และ BLACKBASS พร้อมเมนู โหมดบรรยาย แป้นพิมพ์ตั้งชื่อ สถิติ และผลการแข่งขันภาษาไทย</p>
+<p>ปรับสีและภาพวิดีโอ เพิ่มซับไทยใน 101 คลิปและระหว่างเล่น โดยคงเสียงญี่ปุ่นเดิม</p>
+<details><summary>วิธีเล่นต่อจากเซฟเดิม</summary><p>สำรอง Memory Card ก่อนเปิด CUE ใหม่ เริ่มเกมตั้งแต่หน้าไตเติ้ล แล้วโหลดข้อมูลจากเมนูในเกม หากไม่พบเซฟ ให้เลือกการ์ดใบเดิมใน DuckStation หลีกเลี่ยงการโหลด Save State ของรอมเก่า</p></details>
+<details><summary>ข้อจำกัดที่ทราบ</summary><p>แป้นพิมพ์ยังไม่มี ฌ ฎ ฏ และ ฑ รองรับตัวฐาน 8 ช่อง รวมสระและวรรณยุกต์ได้ 16 รหัส คำอุทานสั้น ๆ บางคลิปไม่มีซับ</p></details></section>
+<section class="support-card"><span class="section-tag">ตัวเลือกเสริม · DuckStation</span><h2>สูตรโกง v1.5</h2>
+<p>รวม 10 สูตร เช่น เลเวลสูงสุด 15 ล็อกเกจ A/F และเพิ่มโอกาสพบปลาใหญ่</p>
+<p><strong>ผู้ที่เคยใช้สูตร 07 ของ BLACKBASS</strong> ให้ปิดชุดเก่าก่อนนำเข้าชุดนี้ สูตร 07 รุ่นเก่าอาจทำให้จอดำหลังเหวี่ยงเบ็ด</p>
+<a href="./downloads/SLPS-02041.cht" class="text-link" download>ดาวน์โหลด SLPS-02041.cht ↓</a>
+<details><summary>วิธีใช้สูตรเสริม</summary><p>สำรองรายการเดิม นำไฟล์ .cht เข้าเมนู Cheats ใน DuckStation แล้วเปิดเฉพาะสูตรที่ต้องการ หากใช้สูตร 07 ให้ตรวจว่ามีคำว่า RC1 v1.5 ในชื่อ ปิดเกมแล้วเริ่มใหม่จาก CUE โดยไม่ใช้ Resume</p></details></section></div>
+<section class="support-card rom-source-card"><h2>ชื่อรอมต้นฉบับและ SHA-1</h2>
+<p>ใช้ไฟล์ .bin จากแผ่นญี่ปุ่น BPS The Choice แบบแทร็กเดียว MODE2/2352 รุ่น SLPS-00198 ใช้กับแพตช์นี้ไม่ได้ หากเก็บไฟล์ไว้ใน ZIP หรือ 7z ให้แตกไฟล์ก่อน</p><dl class="rom-source-facts"><dt>ชื่อไฟล์รอมอ้างอิง</dt><dd><code>Matsukata Hiroki no World Fishing (BPS The Choice) [NTSC-J] [SLPS-02041].bin</code></dd><dt>SHA-1 · ต้นฉบับญี่ปุ่น</dt><dd><code>C78B3300D28311F5C9513B97349197A32AC98DA8</code></dd><dt>ขนาดไฟล์</dt><dd>694,397,424 ไบต์</dd><dt>CRC32</dt><dd><code>82463885</code></dd></dl>
+<details><summary>ตรวจสอบ SHA-256 และข้อมูลรุ่น</summary><p>v1.0 ใช้ข้อมูลเกมชุดเดียวกับ RC1 ที่ทดสอบเล่นจนจบแล้ว หากติดตั้ง RC1 อยู่ ใช้งานต่อได้เลย</p><dl class="hashes"><dt>ต้นฉบับญี่ปุ่น</dt><dd><code>af6e8a6c7107eec4ec4f8f01e1a1b6faf94ace55cc2c72b51950687715529352</code></dd><dt>ฉบับภาษาไทย</dt><dd><code>197e50261558e07bbc1ded48bc4ec53586b86e5f0291244a1cdba55744f5a21c</code></dd></dl></details></section>
+<section class="rom-sha1-checker" data-rom-sha1-checker aria-labelledby="sha1-checker-title">
+<span class="section-tag">ตรวจไฟล์ในเครื่องคุณ</span><h2 id="sha1-checker-title">ตรวจสอบ SHA-1 ของรอม</h2>
+<p>เลือกไฟล์ต้นฉบับเพื่อตรวจว่าเป็นรุ่นที่แพตช์รองรับ โดยยังไม่ต้องแปะแพตช์</p>
+<p class="checker-privacy">ไฟล์ถูกอ่านในอุปกรณ์ของคุณเท่านั้น ไม่อัปโหลดหรือบันทึกรอมลงเซิร์ฟเวอร์</p>
+<div class="checker-controls"><label class="checker-field" for="sha1-game">เกมที่ต้องการตรวจ<select id="sha1-game" data-checker-game><option value="auto">ตรวจเทียบทุกเกมอัตโนมัติ</option><option value="famicom">Famicom · ภาค บลูมาร์ลิน</option><option value="ps1">PS1 · สิงห์นักตก</option><option value="matsukata" selected>PS1 · ตกปลารอบโลก</option></select></label>
+<label class="checker-field" for="sha1-file">เลือกไฟล์ .NES หรือ .BIN จากเครื่อง<input id="sha1-file" data-checker-file type="file" accept=".nes,.bin" aria-describedby="sha1-file-hint"></label></div>
+<p id="sha1-file-hint" class="hint">แตก ZIP/7z ก่อนเลือกไฟล์ · Famicom ใช้ .nes รวมส่วนหัว iNES · PS1 ใช้ .bin ทั้งแผ่น · ตรวจไฟล์ต้นฉบับก่อนแปะแพตช์</p>
+<p class="checker-filename" data-checker-filename>ยังไม่ได้เลือกไฟล์</p>
+<p class="checker-expected">SHA-1 ที่รองรับ: <code data-checker-expected></code></p>
+<div class="actions"><button data-checker-start class="button primary" type="button" disabled>ตรวจสอบ SHA-1</button><button data-checker-cancel class="button subtle" type="button" hidden>ยกเลิกการตรวจ</button></div>
+<div data-checker-progress-wrap class="progress-wrap" hidden><div class="progress-heading"><span>กำลังคำนวณในเครื่อง</span><span data-checker-percent>0%</span></div><progress data-checker-progress max="100" value="0" aria-label="ความคืบหน้าการตรวจ SHA-1"></progress></div>
+<p data-checker-status class="status" role="status" aria-live="polite">เลือกไฟล์ต้นฉบับจากเครื่องเพื่อเริ่มตรวจ</p>
+<div data-checker-result class="checker-result" hidden><h3 data-checker-verdict></h3><dl><dt>SHA-1 ของไฟล์ที่เลือก</dt><dd><code data-checker-hash></code></dd><dt>ขนาดไฟล์</dt><dd data-checker-size></dd></dl><p data-checker-explanation></p></div>
+<noscript><p class="status error">กรุณาเปิด JavaScript เพื่อใช้เครื่องมือตรวจ SHA-1</p></noscript>
+</section>
+<noscript>กรุณาเปิด JavaScript เพื่อแปะแพตช์</noscript></main><footer class="site-footer"><p>แพตช์ภาษาไทยโดย John Lowery · แจกฟรี ห้ามจำหน่าย</p></footer>
+</body></html>
