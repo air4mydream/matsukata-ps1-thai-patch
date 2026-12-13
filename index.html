@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="description" content="แปะแพตช์ภาษาไทย Matsukata Hiroki no World Fishing รุ่น BPS The Choice SLPS-02041 พร้อมซับไทยและสูตรเสริมสำหรับ DuckStation"><meta name="theme-color" content="#215b46">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; connect-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; media-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'"><meta name="description" content="แปะแพตช์ภาษาไทย Matsukata Hiroki no World Fishing รุ่น BPS The Choice SLPS-02041 พร้อมซับไทยและสูตรเสริมสำหรับ DuckStation"><meta name="theme-color" content="#215b46">
 <title>ตกปลารอบโลก ของฮิโรกิ มัตสึคาตะ | แพตช์ภาษาไทย PS1</title>
 
 <link rel="stylesheet" href="./assets/site-v1.1.css">
@@ -12,6 +12,8 @@
 <script defer src="./assets/rom-sha1-checker-v1.8.js"></script>
 <link rel="stylesheet" href="./assets/controller-v1.css">
 <script defer src="./assets/controller-v1.js"></script>
+<link rel="stylesheet" href="./assets/trailer-v1.css">
+<script defer src="./assets/trailer-v1.js"></script>
 </head><body>
 <a class="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
 <header class="topbar"><a class="back-link" href="/">← กลับหน้ารวมแพตช์</a><span class="top-note">PLAYSTATION 1 · SLPS-02041</span></header>
@@ -20,7 +22,20 @@
 <h1 id="game-title">ตกปลารอบโลก<br>ของฮิโรกิ มัตสึคาตะ</h1>
 <p>Matsukata Hiroki no World Fishing</p>
 <p><strong>BPS The Choice · SLPS-02041</strong> เท่านั้น</p></div>
-<figure class="hero-cover"><img src="./assets/cover-matsukata-th.png" width="1333" height="1180" alt="ปกภาษาไทย ตกปลารอบโลก ของฮิโรกิ มัตสึคาตะ รุ่น BPS The Choice รหัส SLPS-02041"></figure></section>
+<figure class="hero-cover"><img src="./assets/cover-matsukata-th.png" width="1333" height="1180" alt="ปกภาษาไทย ตกปลารอบโลก ของฮิโรกิ มัตสึคาตะ รุ่น BPS The Choice รหัส SLPS-02041"></figure>
+<a class="trailer-link" id="trailer" href="./assets/Matsukata_Thai_Movie_Trailer.mp4" aria-label="ชมตัวอย่างเกม ความยาว 15 วินาที">
+  <img src="./assets/trailer-poster.jpg" width="720" height="540" alt="">
+  <span class="trailer-label"><svg aria-hidden="true" width="38" height="38" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" fill="currentColor"/><path d="M16 11.5 29 20 16 28.5Z" fill="#153e32"/></svg>ชมตัวอย่างเกม<small>0:15</small></span>
+</a>
+<dialog id="trailer-dialog" aria-labelledby="trailer-heading">
+  <div class="trailer-bar">
+    <h2 id="trailer-heading">ตัวอย่างเกม · ตกปลารอบโลก</h2>
+    <form method="dialog"><button type="submit" aria-label="ปิดวิดีโอ" autofocus>✕</button></form>
+  </div>
+  <video width="960" height="720" controls playsinline preload="none" aria-labelledby="trailer-heading" poster="./assets/trailer-poster.jpg"></video>
+  <a href="./assets/Matsukata_Thai_Movie_Trailer.mp4" class="trailer-fallback" hidden>เปิดวิดีโอ MP4 โดยตรง</a>
+</dialog>
+</section>
 <section class="patch-card" aria-labelledby="patch-title">
    <div class="card-heading"><div><p class="section-tag">เริ่มต้นที่นี่</p><h2 id="patch-title">แปะแพตช์ภาษาไทย</h2></div><span class="badge">BIN → BIN + CUE</span></div>
    <ol class="steps" aria-label="ขั้นตอน"><li id="step-source" class="current"><span>1</span>เลือกต้นฉบับ</li><li id="step-check"><span>2</span>ตรวจและแปะแพตช์</li><li id="step-save"><span>3</span>บันทึกฉบับไทย</li></ol>
