@@ -9,14 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - name: Verify original video and store its Git blob
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          cat trailer.part1 trailer.part2 > trailer.mp4
+          for part in a02d1f520b382dffdb3d375b24c9a2fc3f680161 7fc1820f0e04b4a6e190331a70ab475f46c2f77d; do
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$part" --jq .content | base64 -d >> trailer.mp4
+          done
           echo 'edba900ff434ec182d1a45abdc4c36f95235740671ac64f3ca42669cf9d507dc  trailer.mp4' | sha256sum -c -
           base64 -w0 trailer.mp4 > trailer.b64
           jq -n --rawfile content trailer.b64 '{content:$content,encoding:"base64"}' | gh api --method POST "repos/$GITHUB_REPOSITORY/git/blobs" --input - --jq .sha | grep -Fx '0f158875e30d2ff1a80c772ad63655970570a3ee'
