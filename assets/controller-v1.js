@@ -110,8 +110,8 @@ function motion(t){
  const phase=2*Math.PI*t/1500,k=items[idx][2],rotation=k.includes('right'),peak=Math.pow(Math.max(0,Math.sin(phase*1.25)),.55);
  guide.style.setProperty('--phase',playing?Math.min(1,t/duration):0);
  cap.setAttribute('transform',rotation?'translate('+12*Math.cos(phase)+' '+12*Math.sin(phase)+')':'translate(0 0)');
- turn.setAttribute('transform','rotate('+(phase*180/Math.PI+47)+' 459 269)');
- dir.forEach((e,i)=>{e.style.filter=k.includes('pad')&&Math.floor(t/500)%4===i?'brightness(2.1)':''});
+ turn.setAttribute('transform','rotate('+(phase*180/Math.PI+47)+' 0 0)');
+ dir.forEach((e,i)=>{e.classList.toggle('pressed-dir',k.includes('pad')&&Math.floor(t/500)%4===i)});
  all('.halo').forEach(e=>{e.style.strokeWidth='';e.style.strokeOpacity='';});
  all('.lit .halo').forEach((e,i)=>{const hot=k.length===1||i===Math.floor(t/1000)%2;e.style.strokeWidth=hot?7+peak*2:4;e.style.strokeOpacity=hot?1:.62});
  all('.tap').forEach(e=>e.setAttribute('transform','translate(0 0)'));

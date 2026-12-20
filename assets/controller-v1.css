@@ -132,3 +132,20 @@
 #pad-guide #pad-select .halo{pointer-events:all}
 #pad-guide #pad-select text{user-select:none}
 @media(max-width:430px){#pad-guide .row .desc .icon{display:none}}
+/* Simple Outline */
+#pad-guide .land{background:#fff}
+
+#pad-guide .outline text{fill:#182733!important;stroke:none;text-anchor:middle;font-family:Arial,sans-serif;font-weight:700;pointer-events:none}
+#pad-guide .outline .arrow,#pad-guide .outline .turn{opacity:0}
+#pad-guide .outline .pull .arrow,#pad-guide .outline .wind .turn,#pad-guide .outline .lit .turn{opacity:1}
+#pad-guide .outline .lit .tap{filter:none!important}
+#pad-guide .outline .on .surface,#pad-guide .outline .lit .surface,#pad-guide .outline .pressed-dir path,#pad-guide .outline #pad-pad .on path{fill:#ff7900!important}
+#pad-guide .outline .on .cap circle:nth-child(2),#pad-guide .outline .lit .cap circle:nth-child(2){stroke:white}
+#pad-guide .outline .face-key .halo{filter:none!important;stroke:#ff7900!important;opacity:0;pointer-events:none}
+#pad-guide .outline .face-key.lit .halo,#pad-guide .outline .face-key.on .halo{opacity:1;animation:none}
+#pad-guide .outline .face-key .tap{transform-origin:0 0}
+#pad-guide .outline [role=button]:focus-visible{outline:3px solid #ff7900;outline-offset:4px}
+#pad-guide .outline .tap{pointer-events:none}
+#pad-guide .outline .pressed-dir{transform:translateY(4px)}
+#pad-guide .outline .face-key:hover>circle:first-child{stroke:#ff7900}
+
